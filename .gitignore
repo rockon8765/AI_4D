@@ -1,0 +1,19 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Dependency/build output should stay in the OpenSlide workspace, not this deck repo.
+node_modules/
+dist/
+site/
+build/
+
+# Generated exports and previews belong in the project output/archive folder.
+open-slide-preview/
+openslide_outputs/
+exports/
+*.pdf
+*.pptx
